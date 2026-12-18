@@ -1,0 +1,4 @@
+interface:
+  display_name: "Archclean"
+  short_description: "Audit DRY, declarative rules, and module boundaries"
+  default_prompt: "Use $archclean to audit this system for DRY, single-place declarative rules, and clean module boundaries."
