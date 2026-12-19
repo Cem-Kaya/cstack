@@ -1,4 +1,4 @@
-# cems-stack
+# cstack
 
 Opinionated agent skills for keeping codebases clean, declarative, and easy to
 change. Inspired by [tstack](https://github.com/t3dotgg/tstack),
@@ -26,7 +26,7 @@ Codex / `/archclean` in Claude Code):
 Install with the skills CLI:
 
 ```sh
-npx skills add Cem-Kaya/cems-stack
+npx skills add Cem-Kaya/cstack
 ```
 
 Or copy `skills/archclean` into your agent's skills directory (for example
