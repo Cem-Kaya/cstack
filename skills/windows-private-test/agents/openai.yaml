@@ -1,0 +1,4 @@
+interface:
+  display_name: "Private Windows Testing"
+  short_description: "Run Windows UI tests off the active desktop"
+  default_prompt: "Use $windows-private-test to test this Windows application without interrupting my desktop."
